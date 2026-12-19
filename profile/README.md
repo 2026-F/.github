@@ -49,12 +49,12 @@ ArtBid는 신진 작가와 소규모 갤러리의 작품을 발견하고, 실시
     <th>라이브 방송</th>
   </tr>
   <tr>
-    <td align="center"><img src="assets/features/mypage.gif" width="300" alt="관심 작품 전시관, 입찰 내역, 소장 작품(시연용 데이터)"></td>
-    <td align="center"><img src="assets/features/live-auction.gif" width="300" alt="라이브 작품 소개, 채팅 및 입찰 시연"></td>
+    <td align="center"><img src="assets/features/mypage.gif" width="300" alt="관심 작품 전시관, 입찰 내역, 소장 작품"></td>
+    <td align="center"><img src="assets/features/live-auction.gif" width="300" alt="라이브 작품 소개, 채팅 및 입찰"></td>
   </tr>
   <tr>
-    <td align="center">관심 작품, 입찰 내역과 소장 작품을 한곳에서 확인합니다. (시연용 예시 데이터)</td>
-    <td align="center">실시간 작품 소개를 시청하며 채팅과 입찰에 참여합니다. (시연용 영상 및 예시 데이터)</td>
+    <td align="center">관심 작품, 입찰 내역과 소장 작품을 한곳에서 확인합니다.</td>
+    <td align="center">실시간 작품 소개를 시청하며 채팅과 입찰에 참여합니다.</td>
   </tr>
 </table>
 
@@ -63,6 +63,10 @@ ArtBid는 신진 작가와 소규모 갤러리의 작품을 발견하고, 실시
 ## 💡 Service Architecture
 
 ![ArtBid 서비스 아키텍처](assets/service-architecture.png)
+
+### Auction & Payment Flow
+
+![실시간 입찰, 경매 마감 및 결제 처리 흐름](assets/auction-payment-flow.png)
 
 <br>
 
