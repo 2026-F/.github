@@ -4,7 +4,7 @@
 </h2>
 
 <p align="center">
-  <a href="https://artbid-chi.vercel.app/"><strong>ArtBid 배포 사이트 바로가기</strong></a>
+  <a href="https://artbid-chi.vercel.app/"><strong>Artbid</strong></a>
 </p>
 
 <p align="center">
@@ -24,42 +24,54 @@ ArtBid는 신진 작가와 소규모 갤러리의 작품을 발견하고, 실시
 ## 🏁 Features
 
 <table>
-  <tr>
-    <th width="50%"><h3>작품 탐색</h3></th>
-    <th width="50%"><h3>실시간 경매</h3></th>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/features/artwork-discovery.gif" width="300" alt="카테고리별 작품 탐색 및 상세 관람"></td>
-    <td align="center"><img src="assets/features/realtime-auction.gif" width="300" alt="실시간 경매 현황 및 입찰 금액 선택"></td>
-  </tr>
-  <tr>
-    <td align="center">카테고리별 작품을 탐색하고 작품과 작가 정보를 확인합니다.</td>
-    <td align="center">현재가와 남은 시간, 실시간 입찰 내역을 확인하며 입찰에 참여합니다.</td>
-  </tr>
-  <tr>
-    <th><h3>3D 작품 뷰어</h3></th>
-    <th><h3>공간 미리보기</h3></th>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/features/3d-viewer.gif" width="300" alt="3D 작품 회전 및 확대·축소"></td>
-    <td align="center"><img src="assets/features/space-preview.gif" width="300" alt="벽 사진에 작품 배치 및 크기 조절"></td>
-  </tr>
-  <tr>
-    <td align="center">작품을 여러 각도에서 회전하고 확대해 감상합니다.</td>
-    <td align="center">내 공간의 사진에 작품을 배치하고 크기를 조절해 미리 감상합니다.</td>
-  </tr>
-  <tr>
-    <th><h3>마이페이지</h3></th>
-    <th><h3>라이브 방송</h3></th>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/features/mypage.gif" width="300" alt="관심 작품 전시관, 입찰 내역, 소장 작품"></td>
-    <td align="center"><img src="assets/features/live-auction.gif" width="300" alt="라이브 작품 소개, 채팅 및 입찰"></td>
-  </tr>
-  <tr>
-    <td align="center">관심 작품, 입찰 내역과 소장 작품을 한곳에서 확인합니다.</td>
-    <td align="center">실시간 작품 소개를 시청하며 채팅과 입찰에 참여합니다.</td>
-  </tr>
+  <tbody>
+    <tr>
+      <th width="50%"><h3>작품 탐색</h3></th>
+      <th width="50%"><h3>실시간 경매</h3></th>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td align="center"><img src="assets/features/artwork-discovery.gif" width="300" alt="카테고리별 작품 탐색 및 상세 관람"></td>
+      <td align="center"><img src="assets/features/realtime-auction.gif" width="300" alt="실시간 경매 현황 및 입찰 금액 선택"></td>
+    </tr>
+    <tr>
+      <td align="center">카테고리별 작품을 탐색하고 작품과 작가 정보를 확인합니다.</td>
+      <td align="center">현재가와 남은 시간, 실시간 입찰 내역을 확인하며 입찰에 참여합니다.</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th><h3>3D 작품 뷰어</h3></th>
+      <th><h3>공간 미리보기</h3></th>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td align="center"><img src="assets/features/3d-viewer.gif" width="300" alt="3D 작품 회전 및 확대·축소"></td>
+      <td align="center"><img src="assets/features/space-preview.gif" width="300" alt="벽 사진에 작품 배치 및 크기 조절"></td>
+    </tr>
+    <tr>
+      <td align="center">작품을 여러 각도에서 회전하고 확대해 감상합니다.</td>
+      <td align="center">내 공간의 사진에 작품을 배치하고 크기를 조절해 미리 감상합니다.</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th><h3>마이페이지</h3></th>
+      <th><h3>라이브 방송</h3></th>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td align="center"><img src="assets/features/mypage.gif" width="300" alt="관심 작품 전시관, 입찰 내역, 소장 작품"></td>
+      <td align="center"><img src="assets/features/live-auction.gif" width="300" alt="라이브 작품 소개, 채팅 및 입찰"></td>
+    </tr>
+    <tr>
+      <td align="center">관심 작품, 입찰 내역과 소장 작품을 한곳에서 확인합니다.</td>
+      <td align="center">실시간 작품 소개를 시청하며 채팅과 입찰에 참여합니다.</td>
+    </tr>
+  </tbody>
 </table>
 
 <br>
