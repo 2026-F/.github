@@ -66,31 +66,18 @@ sequenceDiagram
     end
 ```
 
-### 배포 및 모니터링
-
-- **Frontend:** Vercel
-- **Backend:** AWS EC2, Docker
-- **CI/CD:** GitHub Actions, GitHub Container Registry (GHCR)
-- **Load Test:** k6
-- **Monitoring:** Spring Boot Actuator, Micrometer, Prometheus, Grafana, cAdvisor
-
 <br>
 
 ## 기술 스택
 
 | 구분 | 기술 |
 | :---: | --- |
-| **Frontend** | ![Next.js 14](https://img.shields.io/badge/Next.js_14-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![React 18](https://img.shields.io/badge/React_18-149ECA?style=for-the-badge&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) <br> ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge) ![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white) |
-| **Backend** | ![Java 21](https://img.shields.io/badge/Java_21-E76F00?style=for-the-badge&logo=openjdk&logoColor=white) ![Spring Boot 3.3](https://img.shields.io/badge/Spring_Boot_3.3-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) <br> ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white) |
+| **Frontend** | ![Next.js 14](https://img.shields.io/badge/Next.js_14-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![React 18](https://img.shields.io/badge/React_18-149ECA?style=for-the-badge&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white) |
+| **Backend** | ![Java 21](https://img.shields.io/badge/Java_21-E76F00?style=for-the-badge&logo=openjdk&logoColor=white) ![Spring Boot 3.3](https://img.shields.io/badge/Spring_Boot_3.3-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white) |
 | **Database** | ![PostgreSQL 16](https://img.shields.io/badge/PostgreSQL_16-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis 7](https://img.shields.io/badge/Redis_7-DC382D?style=for-the-badge&logo=redis&logoColor=white) |
-| **Realtime & Event** | ![SSE](https://img.shields.io/badge/SSE-2563EB?style=for-the-badge) ![Redis Lua](https://img.shields.io/badge/Redis_Lua-DC382D?style=for-the-badge&logo=lua&logoColor=white) ![Redis Streams](https://img.shields.io/badge/Redis_Streams-DC382D?style=for-the-badge&logo=redis&logoColor=white) <br> ![Transactional Outbox](https://img.shields.io/badge/Transactional_Outbox-475569?style=for-the-badge) |
-| **Security** | ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white) ![HMAC-SHA256](https://img.shields.io/badge/HMAC--SHA256-475569?style=for-the-badge) |
-| **Live Streaming & 3D/AR** | ![Amazon IVS Real-Time](https://img.shields.io/badge/Amazon_IVS_Real--Time-FF9900?style=for-the-badge) ![IVS Web Broadcast SDK](https://img.shields.io/badge/IVS_Web_Broadcast_SDK-232F3E?style=for-the-badge) <br> ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white) ![Google model-viewer](https://img.shields.io/badge/Google_model--viewer-4285F4?style=for-the-badge&logo=google&logoColor=white) |
-| **Media** | ![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge) ![AWS Elemental MediaConvert](https://img.shields.io/badge/AWS_MediaConvert-FF9900?style=for-the-badge) ![MinIO (로컬)](https://img.shields.io/badge/MinIO_(Local)-C72E49?style=for-the-badge) |
-| **Payment** | ![Toss Payments](https://img.shields.io/badge/Toss_Payments-0064FF?style=for-the-badge) |
-| **DevOps** | ![AWS EC2](https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white) <br> ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) <br> ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![GHCR](https://img.shields.io/badge/GHCR-181717?style=for-the-badge&logo=github&logoColor=white) |
-| **Test** | ![Spring Boot Test](https://img.shields.io/badge/Spring_Boot_Test-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge) ![k6](https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white) |
-| **Monitoring** | ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white) ![cAdvisor](https://img.shields.io/badge/cAdvisor-475569?style=for-the-badge) <br> ![Micrometer](https://img.shields.io/badge/Micrometer-4A90E2?style=for-the-badge) |
+| **Media & Payment** | ![Amazon IVS Real-Time](https://img.shields.io/badge/Amazon_IVS_Real--Time-FF9900?style=for-the-badge) ![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge) ![Google model-viewer](https://img.shields.io/badge/Google_model--viewer-4285F4?style=for-the-badge&logo=google&logoColor=white) ![Toss Payments](https://img.shields.io/badge/Toss_Payments-0064FF?style=for-the-badge) |
+| **DevOps** | ![AWS EC2](https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) |
+| **Monitoring & Test** | ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white) ![cAdvisor](https://img.shields.io/badge/cAdvisor-475569?style=for-the-badge) ![k6](https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge) |
 
 <br>
 
