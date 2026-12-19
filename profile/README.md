@@ -50,11 +50,11 @@ ArtBid는 신진 작가와 소규모 갤러리의 작품을 발견하고, 실시
   </tr>
   <tr>
     <td align="center"><img src="assets/features/mypage.gif" width="300" alt="관심 작품 전시관, 입찰 내역, 소장 작품(시연용 데이터)"></td>
-    <td align="center">GIF 후속 촬영 예정</td>
+    <td align="center"><img src="assets/features/live-auction.gif" width="300" alt="라이브 작품 소개, 채팅 및 입찰 시연"></td>
   </tr>
   <tr>
     <td align="center">관심 작품, 입찰 내역과 소장 작품을 한곳에서 확인합니다. (시연용 예시 데이터)</td>
-    <td align="center">실시간 작품 소개를 시청하며 채팅과 입찰에 참여합니다.</td>
+    <td align="center">실시간 작품 소개를 시청하며 채팅과 입찰에 참여합니다. (시연용 영상 및 예시 데이터)</td>
   </tr>
 </table>
 
