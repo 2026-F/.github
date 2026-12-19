@@ -7,9 +7,9 @@
   <img src="assets/artbid-hero.png" alt="신진 작가와 새로운 컬렉터를 연결하는 실시간 미술품 경매 플랫폼, ArtBid">
 </p>
 
-## 서비스 소개
+## 🎨 Introduce
 
-ArtBid는 신진 작가와 소규모 갤러리의 작품을 발견하고, 실시간 온라인 경매를 통해 소장할 수 있는 미술품 거래 서비스입니다.
+ArtBid는 신진 작가와 소규모 갤러리의 작품을 발견하고, 실시간 온라인 경매를 통해 소장할 수 있는 미술품 거래 플랫폼입니다.
 
 미술품 구매 경험이 적은 컬렉터도 작품과 작가의 이야기를 살펴보고 라이브 방송에서 작품을 감상하며 경매에 참여할 수 있습니다. 3D 뷰어와 공간 미리보기 기능은 작품을 자신의 공간에 배치해 보는 경험을 제공해 구매 결정을 돕습니다.
 
@@ -17,56 +17,56 @@ ArtBid는 신진 작가와 소규모 갤러리의 작품을 발견하고, 실시
 
 <br>
 
-## 주요 기능
+## 🏁 Features
 
-| 기능 | 설명 |
-| --- | --- |
-| 작품 탐색과 사전 관람 | 카테고리, 작가 및 작품 정보를 살펴보고 경매 시작 전 작품을 미리 관람합니다. 관심 작품을 저장해 다시 확인할 수 있습니다. |
-| 실시간 온라인 경매 | 입찰 가격, 현재 최고가, 입찰 현황과 남은 시간을 실시간으로 확인하며 경매에 참여합니다. 마감까지 30초 이하인 시점에 유효한 입찰이 들어오면 기존 마감 시각을 30초 연장합니다(Anti-Sniping). |
-| 라이브 방송과 채팅 | 경매 진행자가 작품을 실시간으로 소개하고, 시청자는 방송을 보면서 채팅과 입찰에 참여합니다. 한 번의 라이브 방송에서 여러 작품의 경매를 순차적으로 진행할 수 있습니다. |
-| 3D 및 AR 작품 미리보기 | 3D 뷰어로 작품을 여러 각도에서 감상하고, 카메라 또는 사진을 활용해 자신의 공간에 작품을 배치해 볼 수 있습니다. 지원 기기에서는 AR 기능도 이용할 수 있습니다. |
-| 결제 및 배송·정산 관리 | 낙찰 이후 토스페이먼츠 결제, 배송 정보 확인, 위탁자의 판매 내역 및 정산 관리를 지원합니다. |
-| 위탁 및 심사 관리 | 위탁자는 작품 정보와 미디어를 등록하고, 관리자는 등록된 작품을 심사하며 경매 개설과 운영을 관리합니다. |
-| 마이페이지 | 관심 작품, 입찰 내역, 결제 및 주문 내역과 소장 작품을 확인하고 회원 정보를 관리합니다. |
-| 디지털 작품 보증서 | 작품 정보를 기반으로 서명된 보증서를 발급하고, 일련번호와 서명을 통해 발급 정보의 진위를 검증하는 API를 제공합니다. |
+<table>
+  <tr>
+    <th width="50%">작품 탐색</th>
+    <th width="50%">실시간 경매</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/features/artwork-discovery.gif" width="300" alt="카테고리별 작품 탐색 및 상세 관람"></td>
+    <td align="center"><img src="assets/features/realtime-auction.gif" width="300" alt="실시간 경매 현황 및 입찰 금액 선택"></td>
+  </tr>
+  <tr>
+    <td align="center">카테고리별 작품을 탐색하고 작품과 작가 정보를 확인합니다.</td>
+    <td align="center">현재가와 남은 시간, 실시간 입찰 내역을 확인하며 입찰에 참여합니다.</td>
+  </tr>
+  <tr>
+    <th>3D 작품 뷰어</th>
+    <th>공간 미리보기</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/features/3d-viewer.gif" width="300" alt="3D 작품 회전 및 확대·축소"></td>
+    <td align="center"><img src="assets/features/space-preview.gif" width="300" alt="벽 사진에 작품 배치 및 크기 조절"></td>
+  </tr>
+  <tr>
+    <td align="center">작품을 여러 각도에서 회전하고 확대해 감상합니다.</td>
+    <td align="center">내 공간의 사진에 작품을 배치하고 크기를 조절해 미리 감상합니다.</td>
+  </tr>
+  <tr>
+    <th>마이페이지</th>
+    <th>라이브 방송</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/features/mypage.gif" width="300" alt="관심 작품 전시관, 입찰 내역, 소장 작품(시연용 데이터)"></td>
+    <td align="center">GIF 후속 촬영 예정</td>
+  </tr>
+  <tr>
+    <td align="center">관심 작품, 입찰 내역과 소장 작품을 한곳에서 확인합니다. (시연용 예시 데이터)</td>
+    <td align="center">실시간 작품 소개를 시청하며 채팅과 입찰에 참여합니다.</td>
+  </tr>
+</table>
 
 <br>
 
-## 서비스 아키텍처
+## 💡 Service Architecture
 
 ![ArtBid 서비스 아키텍처](assets/service-architecture.png)
 
-### 실시간 입찰 처리
-
-```mermaid
-sequenceDiagram
-    participant U as 입찰자
-    participant B as Spring Boot
-    participant R as Redis
-    participant P as PostgreSQL
-    participant V as 경매 구독자
-
-    U->>B: 입찰 요청
-    B->>R: Lua 스크립트로 입찰 판정
-    R-->>B: 입찰 판정 결과
-    alt Redis 입찰 판정 통과
-        B->>P: 조건부 UPDATE 및 입찰 기록 저장
-        alt 데이터베이스 반영 성공
-            P-->>B: 트랜잭션 커밋
-            B-->>V: SSE 경매 상태 이벤트
-            B-->>U: 입찰 성공 응답
-        else 데이터베이스 반영 실패
-            P-->>B: 반영 실패
-            B-->>U: 실패 응답
-        end
-    else 입찰 조건 미충족
-        B-->>U: 입찰 거절
-    end
-```
-
 <br>
 
-## 기술 스택
+## 🔧 Technology Stack
 
 | 구분 | 기술 |
 | :---: | --- |
@@ -79,7 +79,7 @@ sequenceDiagram
 
 <br>
 
-## 👥 Member
+## 👥 Team-F
 
 | Name | 이용욱 | 이혜령 | 김형수 | 정혜원 |
 | :---: | :---: | :---: | :---: | :---: |
