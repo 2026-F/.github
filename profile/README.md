@@ -1,12 +1,10 @@
-<h1 align="center">ArtBid</h1>
+<h2 align="center">
+  <a href="https://github.com/2026-F/frontend">Frontend</a> |
+  <a href="https://github.com/2026-F/Artbid">Backend</a>
+</h2>
 
 <p align="center">
-  <a href="https://github.com/2026-F/frontend"><strong>Frontend</strong></a> ·
-  <a href="https://github.com/2026-F/Artbid"><strong>Backend</strong></a>
-</p>
-
-<p align="center">
-  <strong>신진 작가와 새로운 컬렉터를 연결하는 실시간 미술품 경매 플랫폼</strong>
+  <img src="assets/artbid-hero.png" alt="신진 작가와 새로운 컬렉터를 연결하는 실시간 미술품 경매 플랫폼, ArtBid">
 </p>
 
 ## 서비스 소개
